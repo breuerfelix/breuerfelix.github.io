@@ -13,6 +13,6 @@
   },
   "devDependencies": {
     "@lhci/cli": "0.17.0",
-    "@playwright/test": "1.66.0"
+    "@playwright/test": "1.66.1"
   }
 }
